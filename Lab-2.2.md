@@ -6,11 +6,11 @@ https://docs.graylog.org/docs/centos
 
 That is the link to the guide I used but the basis of it, is as follows...
 
-# Java
+## Java
 
 `sudo yum install java-<version_number>-openjdk-headless.x86_64` where version num is whatever is up to date. I used 11.
 
-# MongoDB
+## MongoDB
 
 Mongo is easy, firstly `touch /etc/yum.repos.d/mongodb-org.repo` and add the following contents:
 
@@ -20,7 +20,7 @@ Then install Mongo with `sudo yum install mongodb-org`.
 
 Then enable, and start the `mongod.service` via `systemctl`.
 
-# Elasticsearch
+## Elasticsearch
 
 This is where Rubera got stuck but I didn't. Shits weird, don't ask me.
 
@@ -38,7 +38,7 @@ Edit the Elastic conf file (`/etc/elasticsearch/elasticsearch.yml`) and add the 
 
 Now enable, and start `elasticsearch.service` with `systemctl`.
 
-# Finally, Graylog
+## Finally, Graylog
 
 ** MAKE SURE JAVA IS INSTALLED **
 
@@ -55,7 +55,7 @@ Scrolling down, we will find the `http_bind_address`, set this to your logging s
 Finally, enable and start `graylog-server.service` with `systemctl` and you should be boolin.
 
 
-## Web01 Logging
+# Web01 Logging
 
 This part was hard for me because I've never worked with any type of logging. I still have no real concept of how I did it, but I found a place in Graylog that said I needed an index, and I copied Devin's picture:
 
