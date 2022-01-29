@@ -66,3 +66,7 @@ And then, go back to web01 and go into the `etc/rsyslog.d/sec350.conf` file and 
 
 Once done, restart rsyslog and log out and back in while Graylog is on. This should capture data similar to this:
 
+![Screenshot_13](https://user-images.githubusercontent.com/70776282/151672682-b76b0314-3825-4b5b-8c27-3b76a7cf5e69.png)
+
+
+And that's it, have fun.
