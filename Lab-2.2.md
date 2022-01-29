@@ -1,4 +1,4 @@
-## Pain and Suffering is the moral of the story with Graylog.
+# Pain and Suffering is the moral of the story with Graylog.
 
 Not really, I just forgot to download java and thats why mine was working for 3 hours (not crying inside). 
 
