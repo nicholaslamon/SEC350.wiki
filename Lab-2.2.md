@@ -59,3 +59,10 @@ Finally, enable and start `graylog-server.service` with `systemctl` and you shou
 
 This part was hard for me because I've never worked with any type of logging. I still have no real concept of how I did it, but I found a place in Graylog that said I needed an index, and I copied Devin's picture:
 
+![image](https://user-images.githubusercontent.com/70776282/151672594-9d9275f2-3d45-4188-affc-45548ecc40fa.png)
+
+
+And then, go back to web01 and go into the `etc/rsyslog.d/sec350.conf` file and add the port (1514) onto the end of each of the lines.
+
+Once done, restart rsyslog and log out and back in while Graylog is on. This should capture data similar to this:
+
