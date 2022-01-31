@@ -7,4 +7,4 @@ We messed around with time in the logs in Linux today. Was pretty easy to do wit
 
 Add a `#` before the underlined line, and that will log local messages with the timezone they are in. :)
 
-Easy peasy lemons get sqeeuzed-y \o/
+Easy peasy lemons get squeezed-y \o/
