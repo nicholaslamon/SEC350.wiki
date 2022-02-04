@@ -12,7 +12,7 @@ Name servers can be assigned via `set system name-server [address]`
 NAT sucked in Cisco but doesn't seem tooooo bad in vyOS. `set nat source rule [num] description [something about this being a nat to and from]`, `set nat source rule 10 outbound-interface eth[#]`, `set nat source rule 10 source address [address]/[cidr]`, and lastly `set nat source rule 10 translation address masquerade`.
 
 DNS forwarding is pretty straight forward, just sends DNS info into a network.
-`set service dns forwarding listen address [address]`, `set service dns forwarding allow-from [network address]/[cidr]`, `set service dns forwarding system`.
+`set service dns forwarding listen-address [address]` where the address is the inward facing address, `set service dns forwarding allow-from [network address]/[cidr]`, `set service dns forwarding system`.
 
 REMEMBER TO COMMIT AND SAVE EVERY COMMAND RUN OR YOU WILL CRY.
 
