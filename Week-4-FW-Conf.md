@@ -1,3 +1,5 @@
+fw01
+
 ```
 firewall {
     name DMZ-to_WAN {
