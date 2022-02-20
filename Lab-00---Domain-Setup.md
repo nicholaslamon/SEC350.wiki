@@ -22,9 +22,9 @@ Install-ADDSForest `
 
 -DomainMode "WinThreshold" `
 
--DomainName "VirtualGyanis.Com" `
+-DomainName "[domain name]" `
 
--DomainNetbiosName "VIRTUALGYANIS" `
+-DomainNetbiosName "[netbios name]" `
 
 -ForestMode "WinThreshold" `
 
