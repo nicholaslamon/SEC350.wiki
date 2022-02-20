@@ -1,10 +1,10 @@
-### No idea why I don't have this written down somewhere...
+# No idea why I don't have this written down somewhere...
 
 On your Management server, Select "Add Roles and features" and select the `Active Directory Domain Services` and `DNS Server`, let them install. Promote the server to a Domain Controller, and then in the new popup, select the `new forest` option and enter the domain name.
 
 Click thru the rest, and you're done!
 
-# Uh, here's a powershell script that will do it all for you
+### Uh, here's a powershell script that will do it all for you
 
 ##############################################
 
