@@ -65,3 +65,13 @@ subnet 172.16.150.0 netmask 255.255.255.0 {
 }
 ```
 
+## Traveller
+
+Seems pretty easy:
+
+1. `ssh-keygen`
+1. `ssh to jump`
+1. `vi ~/.ssh/authorized_keys`
+1. copy .pub key from travller
+1. `:wq`
+1. Done!
