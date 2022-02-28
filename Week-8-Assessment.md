@@ -22,9 +22,9 @@ For the assessment, you will be given a 3 zone network to configure that consist
 1. WKS1 should use dhcp addressing
 1. edge01 should log kernel events (the firewall deny messages to graylog)
 
-## Prelim
+## Prelim/Edge01
 
-Follow the lovely doc that Nick has shared with me to get the new fw01 setup and ready to go. Once that is done, go to MGMT and ssh in and copy paste the commands.
+Follow the lovely doc that Nick has shared with me to get the new edge01 setup and ready to go. Once that is done, go to MGMT and ssh in and copy paste the rest of the config.
 
 ## NGINX
 
