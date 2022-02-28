@@ -44,3 +44,24 @@ Setup the regular stuff (hostname, network access, sudo user) and then follow th
 1. `cd /vaR/www/`
 1. `touch index.html`
 1. `vi index.html`
+
+## DHCP
+
+sudo apt install isc-dhcp-server
+cd /etc/dhcp/ 
+vi dhcpd.conf
+
+Sample Conf:
+
+ 
+```default-lease-time 600;
+max-lease-time 7200;
+authoritative;
+ 
+subnet 172.16.150.0 netmask 255.255.255.0 {
+ range 172.16.150.100 172.16.150.150;
+  option routers 172.16.150.2;
+ option domain-name-servers 8.8.8.8;
+}
+```
+
