@@ -51,7 +51,7 @@ sudo apt install isc-dhcp-server
 cd /etc/dhcp/ 
 vi dhcpd.conf
 
-Sample Conf:
+Conf:
 
  
 ```default-lease-time 600;
