@@ -47,9 +47,9 @@ Setup the regular stuff (hostname, network access, sudo user) and then follow th
 
 ## DHCP
 
-sudo apt install isc-dhcp-server
-cd /etc/dhcp/ 
-vi dhcpd.conf
+1. `sudo apt install isc-dhcp-server`
+1. `cd /etc/dhcp/` 
+1. `vi dhcpd.conf`
 
 Conf:
 
