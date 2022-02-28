@@ -31,13 +31,6 @@ Follow the lovely doc that Nick has shared with me to get the new edge01 setup a
 Setup the regular stuff (hostname, network access, sudo user) and then follow the following conf.
 (Link if needed https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/?_bt=569896972766&_bk=&_bm=&_bn=g&_bg=134035122191&gclid=CjwKCAiAgvKQBhBbEiwAaPQw3BPt-ItYzIM8iPBufbNN1_-UEfMt3hVDbDpSKuM2x5g_459w6nojoRoC2j0QAvD_BwE)
 
-1. `sudo wget http://nginx.org/keys/nginx_signing.key`
-1. `sudo apt-key add nginx_signing.key`
-1. `cd /etc/apt`
-1. `sudo vi sources.list`
-1. `deb http://nginx.org/packages/ubuntu focal nginx` <- drop on end of file
-1. `deb-src http://nginx.org/packages/ubuntu focal nginx` <- drop on end of file
-1. `sudo apt-get update`
 1. `sudo apt-get install nginx`
 1. `sudo systemctl start nginx.service`
 1. Browse to address of server to make sure it works.
